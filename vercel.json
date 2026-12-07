@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "functions": {
+    "api/spotify.js": {
+      "maxDuration": 30
+    },
+    "api/ytm.js": {
+      "maxDuration": 60
+    },
+    "api/audio.js": {
+      "maxDuration": 60
+    },
+    "api/lyrics.js": {
+      "maxDuration": 12
+    },
+    "api/chat.js": {
+      "maxDuration": 60
+    },
+    "api/dl.js": {
+      "maxDuration": 20
+    },
+    "api/tts.js": {
+      "maxDuration": 30
+    }
+  },
+  "headers": [{"source": "/sw.js", "headers": [{"key": "Cache-Control", "value": "no-cache"}, {"key": "Service-Worker-Allowed", "value": "/"}]}],
+  "rewrites": [
+    {
+      "source": "/((?!api/|sw\\.js|manifest\\.json|icon-).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
